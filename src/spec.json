@@ -1,0 +1,295 @@
+{
+  "title": "Monitoraggio dei consumi energetici",
+  "description": "Controllo mensile dei consumi degli edifici pubblici e confronto con gli obiettivi di risparmio energetico.",
+  "accent": "emerald",
+  "pages": [
+    {
+      "id": "quadro-mensile",
+      "title": "Quadro mensile",
+      "description": "Indicatori e consumi mensili per edificio, utili a evidenziare variazioni e andamento rispetto agli obiettivi.",
+      "metrics": [
+        {
+          "label": "Consumo totale del mese",
+          "value": "18.420 kWh"
+        },
+        {
+          "label": "Variazione sul mese precedente",
+          "value": "-4,8%"
+        },
+        {
+          "label": "Edifici monitorati",
+          "value": "8"
+        },
+        {
+          "label": "Edifici sotto obiettivo",
+          "value": "5"
+        }
+      ],
+      "columns": [
+        "Mese",
+        "Edificio",
+        "Consumo",
+        "Variazione",
+        "Obiettivo",
+        "Esito"
+      ],
+      "rows": [
+        [
+          "01/04/2025",
+          "Palazzo Lumo",
+          "2.840 kWh",
+          "-5,2%",
+          "2.900 kWh",
+          "Sotto obiettivo"
+        ],
+        [
+          "01/04/2025",
+          "Scuola Vela",
+          "3.120 kWh",
+          "-3,1%",
+          "3.200 kWh",
+          "Sotto obiettivo"
+        ],
+        [
+          "01/04/2025",
+          "Biblioteca Nubi",
+          "1.460 kWh",
+          "-6,4%",
+          "1.500 kWh",
+          "Sotto obiettivo"
+        ],
+        [
+          "01/04/2025",
+          "Centro Civico Bruma",
+          "2.210 kWh",
+          "+1,8%",
+          "2.150 kWh",
+          "Sopra obiettivo"
+        ],
+        [
+          "01/04/2025",
+          "Palestra Riva",
+          "2.760 kWh",
+          "-2,7%",
+          "2.800 kWh",
+          "Sotto obiettivo"
+        ],
+        [
+          "01/04/2025",
+          "Archivio Selva",
+          "1.180 kWh",
+          "-4,0%",
+          "1.220 kWh",
+          "Sotto obiettivo"
+        ],
+        [
+          "01/04/2025",
+          "Teatro Alveo",
+          "2.950 kWh",
+          "+2,4%",
+          "2.850 kWh",
+          "Sopra obiettivo"
+        ],
+        [
+          "01/04/2025",
+          "Deposito Quercia",
+          "1.900 kWh",
+          "-7,1%",
+          "2.000 kWh",
+          "Sotto obiettivo"
+        ]
+      ],
+      "form": [
+        "Mese",
+        "Edificio",
+        "Consumo",
+        "Variazione",
+        "Obiettivo",
+        "Esito"
+      ]
+    },
+    {
+      "id": "andamento-storico",
+      "title": "Andamento storico",
+      "description": "Serie mensile aggregata per seguire il consumo complessivo e individuare cambiamenti nel tempo.",
+      "metrics": [
+        {
+          "label": "Media mensile",
+          "value": "19.135 kWh"
+        },
+        {
+          "label": "Mese con consumo minimo",
+          "value": "Marzo 2025"
+        },
+        {
+          "label": "Riduzione dal gennaio",
+          "value": "8,6%"
+        }
+      ],
+      "columns": [
+        "Mese",
+        "Consumo totale",
+        "Obiettivo mensile",
+        "Scostamento",
+        "Esito"
+      ],
+      "rows": [
+        [
+          "Gennaio 2025",
+          "20.160 kWh",
+          "19.800 kWh",
+          "+360 kWh",
+          "Sopra obiettivo"
+        ],
+        [
+          "Febbraio 2025",
+          "19.480 kWh",
+          "19.600 kWh",
+          "-120 kWh",
+          "Sotto obiettivo"
+        ],
+        [
+          "Marzo 2025",
+          "18.910 kWh",
+          "19.300 kWh",
+          "-390 kWh",
+          "Sotto obiettivo"
+        ],
+        [
+          "Aprile 2025",
+          "18.420 kWh",
+          "19.000 kWh",
+          "-580 kWh",
+          "Sotto obiettivo"
+        ],
+        [
+          "Maggio 2025",
+          "17.960 kWh",
+          "18.700 kWh",
+          "-740 kWh",
+          "Sotto obiettivo"
+        ],
+        [
+          "Giugno 2025",
+          "17.520 kWh",
+          "18.200 kWh",
+          "-680 kWh",
+          "Sotto obiettivo"
+        ],
+        [
+          "Luglio 2025",
+          "18.140 kWh",
+          "18.000 kWh",
+          "+140 kWh",
+          "Sopra obiettivo"
+        ],
+        [
+          "Agosto 2025",
+          "17.890 kWh",
+          "17.900 kWh",
+          "-10 kWh",
+          "Sotto obiettivo"
+        ]
+      ],
+      "form": [
+        "Mese",
+        "Consumo totale",
+        "Obiettivo mensile",
+        "Scostamento",
+        "Esito"
+      ]
+    },
+    {
+      "id": "edifici-monitorati",
+      "title": "Edifici monitorati",
+      "description": "Dettaglio dei consumi più recenti per edificio, con categoria d'uso e indicazione dell'andamento.",
+      "metrics": [
+        {
+          "label": "Edifici con lettura aggiornata",
+          "value": "8"
+        },
+        {
+          "label": "Consumo medio per edificio",
+          "value": "2.303 kWh"
+        },
+        {
+          "label": "Edifici in calo",
+          "value": "6"
+        }
+      ],
+      "columns": [
+        "Edificio",
+        "Categoria",
+        "Consumo mensile",
+        "Consumo precedente",
+        "Andamento"
+      ],
+      "rows": [
+        [
+          "Palazzo Lumo",
+          "Uffici",
+          "2.840 kWh",
+          "2.996 kWh",
+          "In calo"
+        ],
+        [
+          "Scuola Vela",
+          "Istruzione",
+          "3.120 kWh",
+          "3.220 kWh",
+          "In calo"
+        ],
+        [
+          "Biblioteca Nubi",
+          "Cultura",
+          "1.460 kWh",
+          "1.560 kWh",
+          "In calo"
+        ],
+        [
+          "Centro Civico Bruma",
+          "Servizi",
+          "2.210 kWh",
+          "2.171 kWh",
+          "In aumento"
+        ],
+        [
+          "Palestra Riva",
+          "Sport",
+          "2.760 kWh",
+          "2.837 kWh",
+          "In calo"
+        ],
+        [
+          "Archivio Selva",
+          "Uffici",
+          "1.180 kWh",
+          "1.229 kWh",
+          "In calo"
+        ],
+        [
+          "Teatro Alveo",
+          "Cultura",
+          "2.950 kWh",
+          "2.881 kWh",
+          "In aumento"
+        ],
+        [
+          "Deposito Quercia",
+          "Logistica",
+          "1.900 kWh",
+          "2.045 kWh",
+          "In calo"
+        ]
+      ],
+      "form": [
+        "Edificio",
+        "Categoria",
+        "Consumo mensile",
+        "Consumo precedente",
+        "Andamento"
+      ]
+    }
+  ],
+  "layout": "cruscotto"
+}
